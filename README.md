@@ -1,11 +1,7 @@
 <div align="center">
 
-# 🔐 TechVault
-Personal-Tech-Workspace-Developer-Portfolio
-
+# 🔐 TechVault-Personal-Tech-Workspace-Developer-Portfolio                                                                                                               
 </div>
-
----
 
 ## 🧠 About TechVault
 
