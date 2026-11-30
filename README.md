@@ -69,12 +69,17 @@
 
 ```text
 TechVault/
-├── index.html          # Main application shell, navigation & modal viewer
-├── style.css           # Custom styling, glowing accents, animations & responsive design
-├── script.js           # Hash-based SPA router, data store & dynamic page rendering
+├── index.html        # Single-page app shell & nav
+├── script.js         # All pages, data, routing & logic
+├── ai.js             # TechVault AI floating assistant
+├── style.css         # Dark-theme styles
+├── .gitignore
 └── assets/
-    ├── docs/           # Resume, certificates & slide decks (PDF / PPTX)
-    └── thumbs/         # Certificate & media thumbnails
+    ├── logo.png      # Project logo (navbar & favicon)
+    ├── photo.jpg     # Profile photo
+    ├── thumbs/       # Card thumbnail images
+    ├── docs/         # PDFs, PPTXs & certificates
+    └── data/         # Base64 files for offline download
 ```
 
 ---
@@ -96,18 +101,3 @@ Because TechVault has **no external dependencies** and **no build step**, you ca
      python3 -m http.server 8000
      ```
      Then open `http://localhost:8000` in your browser.
-
----
-
-## 🌐 Connect with Me
-
-- **GitHub:** [@yashjadhav1812](https://github.com/yashjadhav1812)
-- **LinkedIn:** [Yash Jadhav](https://linkedin.com/in/yashjadhav1812)
-- **ORCID:** [0009-0003-3000-4571](https://orcid.org/0009-0003-3000-4571)
-- **Email:** [yashhjadhav.tech@gmail.com](mailto:yashhjadhav.tech@gmail.com)
-
----
-
-<div align="center">
-  <sub>Built with 💻, 🔐 & ☕ by <strong>Yash Jadhav</strong></sub>
-</div>
