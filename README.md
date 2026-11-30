@@ -7,8 +7,6 @@
 
 **TechVault** is my personal developer workspace and portfolio designed around **speed, clarity, and zero bloat**. Instead of relying on heavy frontend frameworks or build pipelines, the entire site runs on clean, modular **HTML, CSS, and Vanilla JS** with client-side hash routing, an interactive modal document viewer (for PDFs and presentations), and responsive glassmorphic UI.
 
-**Organizations:** `IEEE NMIET` · `OWASP NMIET`
-
 ---
 
 ## ✨ Key Features & Sections
@@ -22,37 +20,6 @@
 | 📝 **Notes & Tasks** | Searchable personal technical notes and tracked engineering/learning tasks. |
 | 🏆 **Certificates & Achievements** | Verified certificates from hackathons, internships, courses, and publications (e.g., *Smart India Hackathon 2026*, *IMUN*, *JOIREM*). |
 | 📃 **Resume & Contact** | Built-in resume viewer/downloader and direct social & email links. |
-
----
-
-## 🚀 Featured Projects
-
-| Project | Domain | Summary | Tech & Topics | Link |
-| :--- | :--- | :--- | :--- | :--- |
-| **A²IDS** | Cybersecurity / AI | Explainable AI-assisted network intrusion detection pipeline using Random Forest, Autoencoder, SHAP explanations, and an analyst dashboard. | `Python` `Random Forest` `Autoencoder` `SHAP` | [GitHub](https://github.com/yashjadhav1812/A2IDS-Intrusion-Detection-System) |
-| **AgentShield AI** | AI Security | Policy-enforcement and monitoring layer between an AI agent and its tools — defending against prompt injection, enforcing permissions, and logging decisions. | `AI Security` `Prompt Injection` `Policy Engine` | [GitHub](https://github.com/yashjadhav1812/AgentShield-AI) |
-| **SMSentinel** | Machine Learning | Machine learning pipeline that classifies SMS messages as spam or legitimate. | `Python` `Machine Learning` `NLP` | [GitHub](https://github.com/yashjadhav1812/SMSentinel) |
-
----
-
-## 🛠️ Tech Stack & Learning Roadmap
-
-### Core Stack
-`Python` · `Java` · `JavaScript` · `React` · `Cybersecurity` · `Firebase` · `Git & GitHub`
-
-### Core Competencies
-- Full-Stack Application Development
-- Cybersecurity & Networking
-- Cloud Computing
-- Data Structures & Algorithms
-- UI/UX Design & Prototyping
-- Research & Development
-
-### Currently Learning 🎯
-- ☁️ Cloud Computing
-- 🐧 Linux
-- 🎨 UI/UX Design
-- 🛡️ SOC Analyst Skills
 
 ---
 
