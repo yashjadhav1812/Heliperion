@@ -1,12 +1,7 @@
 <div align="center">
 
 # 🔐 TechVault
-
-### **Personal Tech Workspace, Knowledge Hub & Developer Portfolio**
-
-*A sleek, fast, zero-dependency web application built with pure **HTML5, CSS3, and Vanilla JavaScript** — housing my AI & cybersecurity projects, CTF writeups, technical notes, certifications, resume, and learning roadmaps in one place.* 🚀⚡💻
-
-[Explore Repo](https://github.com/yashjadhav1812/TechVault) · [LinkedIn](https://linkedin.com/in/yashjadhav1812) · [ORCID](https://orcid.org/0009-0003-3000-4571) · [Email Me](mailto:yashhjadhav.tech@gmail.com)
+Personal-Tech-Workspace-Developer-Portfolio
 
 </div>
 
