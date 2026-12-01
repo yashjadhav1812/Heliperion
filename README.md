@@ -59,3 +59,13 @@ Because TechVault has **no external dependencies** and **no build step**, you ca
      python3 -m http.server 8000
      ```
      Then open `http://localhost:8000` in your browser.
+
+---
+
+<div align="center">
+  
+**Developed with ❤️ By Yash Jadhav**
+
+⭐ If you find this project interesting, consider giving it a star!
+
+</div>
