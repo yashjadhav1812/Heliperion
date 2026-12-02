@@ -1,6 +1,6 @@
 <div align="center">
     
-<img src="assets/heliperion-logo.webp" width="100" alt="Heliperion Logo">
+<img src="assets/logo.png" width="100" alt="Heliperion Logo">
     
 # 🔐 Heliperion-Personal-Tech-Workspace-Developer-Portfolio                                                                                                               
 </div>
