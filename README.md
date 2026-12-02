@@ -5,9 +5,9 @@
 # 🔐 Heliperion-Personal-Tech-Workspace-Developer-Portfolio                                                                                                               
 </div>
 
-## 🧠 About TechVault
+## 🧠 About Heliperion
 
-**TechVault** is my personal developer workspace and portfolio designed around **speed, clarity, and zero bloat**. Instead of relying on heavy frontend frameworks or build pipelines, the entire site runs on clean, modular **HTML, CSS, and Vanilla JS** with client-side hash routing, an interactive modal document viewer (for PDFs and presentations), and responsive glassmorphic UI.
+**Heliperion** is my personal developer workspace and portfolio designed around **speed, clarity, and zero bloat**. Instead of relying on heavy frontend frameworks or build pipelines, the entire site runs on clean, modular **HTML, CSS, and Vanilla JS** with client-side hash routing, an interactive modal document viewer (for PDFs and presentations), and responsive glassmorphic UI.
 
 ---
 
@@ -28,7 +28,7 @@
 ## 📂 Project Structure
 
 ```text
-TechVault/
+Heliperion/
 ├── index.html        # Single-page app shell & nav
 ├── script.js         # All pages, data, routing & logic
 ├── ai.js             # TechVault AI floating assistant
@@ -46,12 +46,12 @@ TechVault/
 
 ## 🚀 Getting Started
 
-Because TechVault has **no external dependencies** and **no build step**, you can run it locally in seconds:
+Because Heliperion has **no external dependencies** and **no build step**, you can run it locally in seconds:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/yashjadhav1812/TechVault.git
-   cd TechVault
+   git clone https://github.com/yashjadhav1812/Heliperion.git
+   cd Heliperion
    ```
 
 2. **Run locally**
@@ -65,8 +65,8 @@ Because TechVault has **no external dependencies** and **no build step**, you ca
 ---
 
 <div align="center">
-  
-**Developed with ❤️ By Yash Jadhav**
+
+**Developed By [Capture The Globe](https://github.com/CaptureTheGlobe)**
 
 ⭐ If you find this project interesting, consider giving it a star!
 
