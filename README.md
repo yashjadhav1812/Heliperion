@@ -1,6 +1,8 @@
 <div align="center">
-
-# 🔐 TechVault-Personal-Tech-Workspace-Developer-Portfolio                                                                                                               
+    
+<img src="assets/heliperion-logo.webp" width="100" alt="Heliperion Logo">
+    
+# 🔐 Heliperion-Personal-Tech-Workspace-Developer-Portfolio                                                                                                               
 </div>
 
 ## 🧠 About TechVault
