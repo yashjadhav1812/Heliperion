@@ -24,7 +24,9 @@ nav{display:flex;gap:4px;align-items:center;overflow-x:auto;scrollbar-width:none
 nav::-webkit-scrollbar{display:none}
 nav a{position:relative;flex:none;padding:8px 10px;border-radius:10px;font-size:13.5px;font-weight:500;color:#aab4ff;border:1px solid transparent;transition:.25s;opacity:0;animation:drop .6s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--n)*70ms + .2s)}
 nav a:hover{color:#fff;background:#181838;transform:translateY(-2px)}
-nav a.on{color:var(--gold);border-color:var(--blue);background:#15153a}
+nav a.on{color:var(--gold);border-color:rgba(91,108,240,.72);background:linear-gradient(180deg,#191a43 0%,#13142f 100%);transform:translateY(-1px)}
+nav a::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transform-origin:center;opacity:0;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .2s ease}
+nav a.on::after{transform:scaleX(1);opacity:1}
 nav a.contact{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;margin-left:6px;box-shadow:0 4px 18px rgba(63,83,224,.5)}
 nav a.contact.on{border-color:var(--gold)}
 .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer}
@@ -33,7 +35,8 @@ nav a.contact.on{border-color:var(--gold)}
 /* views */
 main{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:0 clamp(16px,4vw,56px)}
 .view{display:none;min-height:calc(100vh - 76px);padding:48px 0 72px}
-.view.active{display:block;animation:fade .5s both}
+.view.active{display:block;animation:pageEnter .42s cubic-bezier(.2,.75,.25,1) both}
+@keyframes pageEnter{from{opacity:0;transform:translateY(10px) scale(.995)}to{opacity:1;transform:translateY(0) scale(1)}}
 .home.active{display:grid;grid-template-columns:minmax(340px,500px) 1fr;gap:clamp(32px,6vw,90px);align-items:center}
 
 /* profile card: static border, no purple/gold RGB animation */
