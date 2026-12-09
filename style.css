@@ -113,7 +113,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   nav a{align-self:flex-start;width:max-content;max-width:100%}
   nav a::after{left:10px;right:10px;width:auto;bottom:4px;transform:scaleX(0);transform-origin:left center}
   nav a.on::after{transform:scaleX(1);opacity:1}
-  nav a.contact{margin:6px 0 0;text-align:center}
+  nav a.contact{align-self:stretch;width:auto;max-width:none;margin:6px 0 0;text-align:center}
   nav a.contact::after{left:10px;right:10px;width:auto;transform:scaleX(0);transform-origin:left center}
   nav a.contact.on::after{transform:scaleX(1)}
   nav a.contact.on{border-color:transparent}
