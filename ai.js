@@ -8,9 +8,9 @@
    <path d="M27 38.5q5 3 10 0" fill="none" stroke="#8da0ff" stroke-width="2" stroke-linecap="round"/><rect x="19" y="50" width="26" height="9" rx="4.5" fill="url(#${id})" opacity=".9"/></svg>`;
   const root = document.createElement('div'); root.id = 'ai';
   root.innerHTML = `<div class="ai-panel" id="ai-panel" hidden role="dialog" aria-label="Heliperion AI chat">
-    <div class="ai-h">${robot('rg2')}<div><b>Heliperion AI</b><small><i></i>Knows everything on this site</small></div><button id="ai-x" aria-label="Close chat">\u00d7</button></div>
+    <div class="ai-h">${robot('rg2')}<div class="ai-brand-meta"><b>Heliperion AI</b><small><i></i>Online <span>·</span> Your personal site guide</small></div><span class="ai-head-tag">AI ASSISTANT</span><button id="ai-x" aria-label="Close chat">\u00d7</button></div>
     <div class="ai-msgs" id="ai-msgs" aria-live="polite"></div><div class="ai-chips" id="ai-chips"></div>
-    <form class="ai-f" id="ai-form"><input id="ai-in" type="text" placeholder="Ask about Yash, projects, papers..." aria-label="Ask Heliperion AI" autocomplete="off"><button class="btn primary sm" type="submit">Ask</button></form></div>
+    <form class="ai-f" id="ai-form"><input id="ai-in" type="text" placeholder="Message Heliperion AI..." aria-label="Ask Heliperion AI" autocomplete="off"><button class="ai-send" type="submit" aria-label="Send message" title="Send message"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12 20 4l-5 16-3-7-8-1Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m12 13 8-9" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button></form></div>
    <div class="ai-tip" id="ai-tip" hidden>Hi! Ask me anything about Yash</div>
    <button class="ai-fab" id="ai-fab" aria-label="Open Heliperion AI chat">${robot('rg1')}</button>`;
   document.body.appendChild(root);
