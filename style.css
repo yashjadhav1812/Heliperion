@@ -604,5 +604,5 @@ input[type=text],input[type=email],input[type=number],input[type=date],textarea{
 .ai-fab::before{inset:-5px}
 
 /* Give the Developer and Builder lines a little more vertical clearance */
-.hero h1 .gold{position:relative;top:10px}
+.hero h1 .gold{position:relative;top:6px}
 
