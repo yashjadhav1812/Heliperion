@@ -609,7 +609,7 @@ R.goals = () => head('Goals','Set goals, check off tasks, grow your green dots a
 
 /* ---------- nav, routing, events ---------- */
 const nav = $('#nav');
-nav.innerHTML = PAGES.map(([id,l],k) => `<a href="#${id}" data-id="${id}" style="--n:${k}" class="${k === PAGES.length - 1 ? 'contact' : ''}">${l}</a>`).join('');
+nav.innerHTML = PAGES.map(([id,l],k) => `<a href="#${id}" data-id="${id}" style="--n:${k}" class="${k === PAGES.length - 1 ? 'contact' : ''}">${k === PAGES.length - 1 ? `<span>${l}</span>` : l}</a>`).join('');
 $('#stack').innerHTML = STACK.map(([n,c,sub],k) => `<span class="tag t-${c}" style="--n:${k}" title="${sub}">${TECH_ICONS[n] || ''}${n}</span>`).join('');
 const curId = () => { let id = (location.hash || '#home').slice(1); if(id === 'tasks') id = 'goals'; return PAGES.some(p => p[0] === id) ? id : 'home'; };
 function route(){
