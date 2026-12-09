@@ -27,8 +27,9 @@ nav a:hover{color:#fff;background:#181838;transform:translateY(-2px)}
 nav a.on{color:var(--gold);border-color:transparent;background:transparent;transform:none}
 nav a::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transform-origin:center;opacity:0;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .2s ease}
 nav a.on::after{transform:scaleX(1);opacity:1}
+nav a.contact::after{display:none}
 nav a.contact{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;margin-left:6px;box-shadow:0 4px 18px rgba(63,83,224,.5)}
-nav a.contact.on{border-color:var(--gold)}
+nav a.contact.on{border-color:transparent}
 .burger{display:none;background:none;border:1px solid var(--line);border-radius:10px;padding:10px;cursor:pointer}
 .burger span{display:block;width:20px;height:2px;background:var(--white);margin:4px 0}
 
