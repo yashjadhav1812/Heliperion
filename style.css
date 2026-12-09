@@ -603,3 +603,6 @@ input[type=text],input[type=email],input[type=number],input[type=date],textarea{
 .ai-fab svg{width:46px;height:46px}
 .ai-fab::before{inset:-5px}
 
+/* Add a little breathing room below the name in the home hero */
+.hero h1 .gold{position:relative;top:6px}
+
