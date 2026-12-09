@@ -598,3 +598,8 @@ input[type=text],input[type=email],input[type=number],input[type=date],textarea{
   .burger{display:flex}
 }
 
+/* Slightly smaller floating AI assistant launcher */
+.ai-fab{width:62px;height:62px}
+.ai-fab svg{width:46px;height:46px}
+.ai-fab::before{inset:-5px}
+
