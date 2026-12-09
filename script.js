@@ -19,7 +19,7 @@ const STACK = [
 ];
 const LEARN = ['Cloud computing','Linux','UI/UX design','SOC analyst skills'];
 const SKILLS = ['Full-Stack Development','Networking','Cloud Computing','UI/UX Design','Data Structures & Algorithms','Cybersecurity','Research & Development','Git & Version Control'];
-const C = { email:'yashhjadhav.tech@gmail.com', phone:'8999806443', li:'https://linkedin.com/in/yashjadhav1812', gh:'https://github.com/yashjadhav1812', orcid:'https://orcid.org/0009-0003-3000-4571' };
+const C = { email:'jadhavyash.tech@gmail.com', phone:'8999806443', li:'https://linkedin.com/in/yashjadhav1812', gh:'https://github.com/yashjadhav1812', orcid:'https://orcid.org/0009-0003-3000-4571' };
 const PDFM = 'application/pdf', PPTM = 'application/vnd.openxmlformats-officedocument.presentationml.presentation';
 const DLS = {
  resume:['assets/docs/resume.pdf','Yash_Jadhav_Resume.pdf'],
