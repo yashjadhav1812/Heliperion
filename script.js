@@ -80,7 +80,7 @@ const ic = n => `<svg class="ic" viewBox="0 0 24 24" aria-hidden="true">${ICON[n
 const brand = n => `<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="${P[n]}"/></svg>`;
 const GHI = brand('gh').replace('<svg','<svg class="ic" style="fill:currentColor;stroke:none"');
 const ORC = '<svg viewBox="0 0 256 256" aria-hidden="true"><circle cx="128" cy="128" r="128" fill="#A6CE39"/><path fill="#fff" d="M86.3 186.2H70.9V79.1h15.4v107.1zM108.9 79.1h41.6c39.6 0 57 28.3 57 53.6 0 27.5-21.5 53.6-56.8 53.6h-41.8V79.1zm15.4 93.3h24.5c34.9 0 42.9-26.5 42.9-39.7 0-21.5-13.7-39.7-43.7-39.7h-23.7v79.4zM88.7 56.8c0 5.5-4.5 10.1-10.1 10.1s-10.1-4.6-10.1-10.1c0-5.6 4.5-10.1 10.1-10.1s10.1 4.6 10.1 10.1z"/></svg>';
-const head = (t, d) => `<div class="ph"><h1>${t}</h1><p class="lead">${d}</p></div>`;
+const head = (t, d) => `<div class="ph"><h1>${t}</h1>${d ? `<p class="lead">${d}</p>` : ''}</div>`;
 const open = (title, src, type = 'pdf') => `data-open="${src}|${title}|${type}"`;
 const dlBtn = (id, label = 'Download', cls = 'ghost') => `<a class="btn ${cls} sm${label ? '' : ' ic-only'}" href="${DLS[id][0]}" data-dl="${id}" download="${DLS[id][1]}"${label ? '' : ' aria-label="Download" title="Download"'}>${ic('dl')}${label ? ' ' + label : ''}</a>`;
 const esc = s => String(s).replace(/[&<>"]/g, m => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
@@ -468,7 +468,7 @@ R.about = () => head('About','Student, builder and researcher.') + `
 
 R.contact = () => {
   const row = (i, n, ico, lab, val, href, copy) => `<${href ? 'a href="' + href + '"' + (href.startsWith('http') ? ' target="_blank" rel="noopener"' : '') : 'div'} class="cl" style="--n:${i}"><span class="bub">${ico}</span><div><small>${lab}</small><b>${val}</b></div>${copy ? `<button type="button" class="btn ghost sm" data-copy="${copy}">Copy</button>` : ''}</${href ? 'a' : 'div'}>`;
-  return head('Contact','Say hello. I read every message.') + `
+  return head('Contact') + `
 <div class="ct2">
  <div class="ct-l">
   ${row(0,0,ic('mail'),'Email',C.email,'mailto:' + C.email,C.email)}
