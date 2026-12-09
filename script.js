@@ -401,14 +401,14 @@ R.notes = () => head('Notes','Study notes you can search, read and download.') +
 R.achievements = () => head('Achievements','Offers, awards and milestones.') +
   `<div class="grid cols3">
    <article class="doc">
-    <div class="th" style="display:grid;place-items:center;background:linear-gradient(135deg,#092f3b,#168b83);color:#fff;font-size:34px;font-weight:800;letter-spacing:2px">UM</div>
+    <div class="th pdf-card-preview" style="overflow:hidden;background:#111827" onclick="open('Unified Mentor Cybersecurity Internship Offer Letter','assets/docs/unified-mentor.pdf')"><iframe src="assets/docs/unified-mentor.pdf#page=1&toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Unified Mentor offer letter preview" loading="lazy" tabindex="-1" style="width:100%;height:100%;border:0;pointer-events:none;background:#fff"></iframe></div>
     <div class="bd"><span class="pill g">Offer letter</span><h3>Cybersecurity Intern – Unified Mentor</h3>
     <p>Selected for a three-month Cybersecurity Internship at Unified Mentor Private Limited, from 15 December 2026 to 15 March 2027.</p>
     <div class="row"><span class="pill">Cybersecurity</span><span class="pill">3 Months</span></div>
     <div class="row"><button class="btn primary sm" ${open('Unified Mentor Cybersecurity Internship Offer Letter','assets/docs/unified-mentor.pdf')}>${ic('eye')} View</button>${dlBtn('unified-mentor')}</div></div>
    </article>
    <article class="doc">
-    <div class="th" style="display:grid;place-items:center;background:linear-gradient(135deg,#101b42,#245c83);color:#fff;font-size:34px;font-weight:800;letter-spacing:2px">DW</div>
+    <div class="th pdf-card-preview" style="overflow:hidden;background:#111827" onclick="open('Dynamite Webtech Web Developer Internship Offer Letter','assets/docs/dynamite-webtech.pdf')"><iframe src="assets/docs/dynamite-webtech.pdf#page=1&toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Dynamite Webtech offer letter preview" loading="lazy" tabindex="-1" style="width:100%;height:100%;border:0;pointer-events:none;background:#fff"></iframe></div>
     <div class="bd"><span class="pill g">Offer letter</span><h3>Web Developer Intern – Dynamite Webtech</h3>
     <p>Selected for the Web Developer Intern position at Dynamite Webtech. Offer letter dated 8 December 2026.</p>
     <div class="row"><span class="pill">Web Development</span></div>
