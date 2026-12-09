@@ -647,3 +647,5 @@ input[type=text],input[type=email],input[type=number],input[type=date],textarea{
 /* Give the Developer and Builder lines a little more vertical clearance */
 .hero h1 .gold{position:relative;top:6px}
 
+/* Restore the contact detail cards entrance animation */
+@keyframes slideIn{from{opacity:0;transform:translateX(-24px)}to{opacity:1;transform:none}}
