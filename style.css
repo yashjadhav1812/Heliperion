@@ -583,8 +583,8 @@ input[type=text],input[type=email],input[type=number],input[type=date],textarea{
   height:2.5px;
   margin:0;
   border-radius:3px;
-  background:#fff;
-  box-shadow:0 0 7px rgba(173,187,255,.28);
+  background:#65e6ff;
+  box-shadow:0 0 8px rgba(101,230,255,.48);
   transition:transform .2s,opacity .2s;
 }
 .burger:hover,.burger:focus-visible{
