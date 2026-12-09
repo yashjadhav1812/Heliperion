@@ -572,7 +572,7 @@ input[type=text],input[type=email],input[type=number],input[type=date],textarea{
   gap:5px;
   border:1px solid rgba(153,169,255,.58);
   border-radius:12px;
-  background:linear-gradient(135deg,#6d28d9 0%,#3157d5 52%,#087fbd 100%);
+  background:linear-gradient(145deg,#252d68,#151b42);
   box-shadow:0 4px 16px rgba(0,0,0,.28),inset 0 1px 0 rgba(255,255,255,.12);
   cursor:pointer;
   -webkit-tap-highlight-color:transparent;
@@ -590,7 +590,7 @@ input[type=text],input[type=email],input[type=number],input[type=date],textarea{
 .burger:hover,.burger:focus-visible{
   outline:none;
   border-color:#b7c2ff;
-  background:linear-gradient(135deg,#7c3aed 0%,#3b6bf0 52%,#0b91d0 100%);
+  background:linear-gradient(145deg,#34418f,#20295c);
   box-shadow:0 0 0 3px rgba(114,128,255,.2),0 5px 18px rgba(0,0,0,.3);
 }
 .burger:active{transform:scale(.96)}
