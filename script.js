@@ -18,7 +18,7 @@ const STACK = [
  ['Git','g','Version Control']
 ];
 const LEARN = ['Cloud computing','Linux','UI/UX design','SOC analyst skills'];
-const SKILLS = ['Full-Stack Development','Networking','Cloud Computing','UI/UX Design','Data Structures & Algorithms','Cybersecurity','Research & Development','Git & Version Control'];
+const SKILLS = ['Full-Stack Development','Networking','Cloud Computing','Linux','UI/UX Design','Data Structures & Algorithms','Cybersecurity','Research & Development','Git & Version Control'];
 const C = { email:'heliperion1812@gmail.com', phone:'8999806443', li:'https://linkedin.com/in/yashjadhav1812', gh:'https://github.com/yashjadhav1812', orcid:'https://orcid.org/0009-0003-3000-4571' };
 const PDFM = 'application/pdf', PPTM = 'application/vnd.openxmlformats-officedocument.presentationml.presentation';
 const DLS = {
