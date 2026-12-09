@@ -29,7 +29,7 @@ nav a::after{content:"";position:absolute;left:14px;right:14px;bottom:5px;height
 nav a.on::after{transform:scaleX(1);opacity:1}
 nav a.contact::after{display:none}
 nav a.contact span{position:relative;display:inline-block}
-nav a.contact span::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transform-origin:left center;opacity:0;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .2s ease}
+nav a.contact span::after{content:"";position:absolute;left:0;right:0;bottom:-3px;height:2px;border-radius:2px;background:var(--gold);transform:scaleX(0);transform-origin:left center;opacity:0;transition:transform .28s cubic-bezier(.2,.8,.2,1),opacity .2s ease}
 nav a.contact.on span::after{transform:scaleX(1);opacity:1}
 nav a.contact{background:linear-gradient(135deg,var(--blue),var(--blue2));color:#fff;margin-left:6px;box-shadow:0 4px 18px rgba(63,83,224,.5)}
 nav a.contact.on{border-color:transparent}
@@ -119,6 +119,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--gold);outline-offse
   nav a.on::after{transform:scaleX(1);opacity:1}
   nav a.contact{align-self:stretch;width:auto;max-width:none;margin:6px 0 0;text-align:center}
   nav a.contact::after{display:none}
+  nav a.contact span::after{bottom:-4px}
   nav a.contact.on{border-color:transparent}
 }
 @media (max-width:1000px){.home.active{grid-template-columns:1fr}}
