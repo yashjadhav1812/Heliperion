@@ -746,10 +746,12 @@ document.addEventListener('submit', e => {
       toast('Message sent');
     }).catch(err => {
       const body = `Hi Yash,\n\n${msg}\n\nFrom: ${name} (${email})`;
-      location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      m.textContent = err && err.name === 'AbortError'
-        ? 'The email service is taking too long to respond. Your message was not confirmed as sent; please try again or email ' + to + '.'
-        : 'Could not send directly (' + (err && err.message ? err.message : 'network error') + '); opening your email app instead. You can also write to ' + to + '.';
+      if(err && err.name === 'AbortError'){
+        m.textContent = 'The email service is taking too long to respond. Your message was not confirmed as sent; please try again or email ' + to + '.';
+      } else {
+        location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        m.textContent = 'Could not send directly (' + (err && err.message ? err.message : 'network error') + '); opening your email app instead. You can also write to ' + to + '.';
+      }
     }).finally(() => { clearTimeout(sendTimeout); btn.disabled = false; btn.innerHTML = orig; });
   }
 });
