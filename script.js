@@ -728,10 +728,13 @@ document.addEventListener('submit', e => {
     fd.append('name', name); fd.append('email', email); fd.append('_replyto', email);
     fd.append('subject', subject); fd.append('_subject', 'Heliperion Contact: ' + subject);
     fd.append('message', msg); fd.append('_template', 'table'); fd.append('_captcha', 'false');
+    const controller = new AbortController();
+    const sendTimeout = setTimeout(() => controller.abort(), 20000);
     fetch('https://formsubmit.co/ajax/' + to, {
       method: 'POST',
       headers: { 'Accept': 'application/json' },
-      body: fd
+      body: fd,
+      signal: controller.signal
     }).then(r => r.text().then(t => { let j = null; try { j = JSON.parse(t); } catch(e) {} return { ok: r.ok, status: r.status, j }; })).then(({ ok, status, j }) => {
       if(j && j.message && /activat/i.test(j.message)){
         m.textContent = 'First-time setup: check ' + to + ' (and Spam) for the FormSubmit activation link, click it once, then send again.';
@@ -744,8 +747,10 @@ document.addEventListener('submit', e => {
     }).catch(err => {
       const body = `Hi Yash,\n\n${msg}\n\nFrom: ${name} (${email})`;
       location.href = `mailto:${to}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-      m.textContent = 'Could not send directly (' + (err && err.message ? err.message : 'network error') + '); opening your email app instead. You can also write to ' + to + '.';
-    }).finally(() => { btn.disabled = false; btn.innerHTML = orig; });
+      m.textContent = err && err.name === 'AbortError'
+        ? 'The email service is taking too long to respond. Your message was not confirmed as sent; please try again or email ' + to + '.'
+        : 'Could not send directly (' + (err && err.message ? err.message : 'network error') + '); opening your email app instead. You can also write to ' + to + '.';
+    }).finally(() => { clearTimeout(sendTimeout); btn.disabled = false; btn.innerHTML = orig; });
   }
 });
 
