@@ -25,6 +25,8 @@ const DLS = {
  resume:['assets/docs/resume.pdf','Yash_Jadhav_Resume.pdf'],
  sih:['assets/docs/sih-certificate.pdf','Smart_India_Hackathon_2026_Certificate.pdf'],
  offer:['assets/docs/imun-offer-letter.pdf','IMUN_Internship_Offer_Letter.pdf'],
+ 'unified-mentor':['assets/docs/unified-mentor.pdf','Unified_Mentor_Cybersecurity_Internship_Offer.pdf'],
+ 'dynamite-webtech':['assets/docs/dynamite-webtech.pdf','Dynamite_Webtech_Web_Developer_Internship_Offer.pdf'],
  'ieee-offer':['assets/docs/ieee-offer-letter.pdf','IEEE_NMIET_Offer_Letter.pdf'],
  joirem:['assets/docs/joirem-certificate.jpg','JOIREM_Publication_Certificate.jpg','image/jpeg'],
  iitcee:['assets/docs/paper-iitcee.pdf','XAI-ADAF_IITCEE_Paper.pdf'],
@@ -402,13 +404,15 @@ R.achievements = () => head('Achievements','Offers, awards and milestones.') +
     <div class="th" style="display:grid;place-items:center;background:linear-gradient(135deg,#092f3b,#168b83);color:#fff;font-size:34px;font-weight:800;letter-spacing:2px">UM</div>
     <div class="bd"><span class="pill g">Offer letter</span><h3>Cybersecurity Intern – Unified Mentor</h3>
     <p>Selected for a three-month Cybersecurity Internship at Unified Mentor Private Limited, from 15 December 2026 to 15 March 2027.</p>
-    <div class="row"><span class="pill">Cybersecurity</span><span class="pill">3 Months</span></div></div>
+    <div class="row"><span class="pill">Cybersecurity</span><span class="pill">3 Months</span></div>
+    <div class="row"><button class="btn primary sm" ${open('Unified Mentor Cybersecurity Internship Offer Letter','assets/docs/unified-mentor.pdf')}>${ic('eye')} View</button>${dlBtn('unified-mentor')}</div></div>
    </article>
    <article class="doc">
     <div class="th" style="display:grid;place-items:center;background:linear-gradient(135deg,#101b42,#245c83);color:#fff;font-size:34px;font-weight:800;letter-spacing:2px">DW</div>
     <div class="bd"><span class="pill g">Offer letter</span><h3>Web Developer Intern – Dynamite Webtech</h3>
     <p>Selected for the Web Developer Intern position at Dynamite Webtech. Offer letter dated 8 December 2026.</p>
-    <div class="row"><span class="pill">Web Development</span></div></div>
+    <div class="row"><span class="pill">Web Development</span></div>
+    <div class="row"><button class="btn primary sm" ${open('Dynamite Webtech Web Developer Internship Offer Letter','assets/docs/dynamite-webtech.pdf')}>${ic('eye')} View</button>${dlBtn('dynamite-webtech')}</div></div>
    </article>
    <article class="doc">
     <div class="th" style="background-image:url('assets/thumbs/offer.jpg')" ${open('IMUN Internship Offer Letter','assets/docs/imun-offer-letter.pdf')}></div>
