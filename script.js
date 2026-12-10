@@ -359,23 +359,33 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
 <div class="rs">
  <article class="paper">
   <h2>Yash Jadhav</h2><div class="t">Computer Science Engineering Student | Software Developer</div>
-  <div class="ct"><span>${ic('mail')} ${C.email}</span><span>${ic('phone')} ${C.phone}</span><span>${ic('pin')} Pune, Maharashtra, India</span></div>
-  <h4>SUMMARY</h4><p>Computer Science Engineering student with expertise in full-stack web and mobile application development, computer networking, cybersecurity, and UI/UX design. Actively involved in research and technical initiatives through IEEE and OWASP NMIET, with a strong focus on innovation, emerging technologies, and developing user-centric solutions to real-world challenges.</p>
+  <div class="ct"><span>${ic('mail')} jadhavyash.tech@gmail.com</span><span>${ic('phone')} 8999806443</span><span>${ic('pin')} Pune, Maharashtra, India</span></div>
+  <div class="ct"><span>${brand('li')} linkedin.com/in/yashjadhav1812</span><span>${GHI} github.com/yashjadhav1812</span><span>${ic('web')} heliperion-1812.vercel.app</span></div>
+  <h4>SUMMARY</h4>
+  <p>Computer Science Engineering student with expertise in full-stack web and mobile application development, computer networking, cybersecurity, and UI/UX design. Actively involved in research and technical initiatives through IEEE and OWASP NMIET, with a strong focus on innovation, emerging technologies, and developing user-centric solutions to real-world challenges.</p>
   <h4>EDUCATION</h4>
-  <div class="it"><div><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><br><em>B.E. in Computer Science and Engineering</em><br>SE SGPA: 8.59, First Class with Distinction</div><small>09/2025 \u2013 06/2028</small></div>
-  <div class="it"><div><b>Marathwada Mitra Mandal's Polytechnic</b><br><em>Diploma in Computer Engineering</em><br>Percentage: 90.00%, First Class with Distinction</div><small>07/2022 \u2013 05/2025</small></div>
-  <div class="it"><div><b>Matru Vidyalaya</b>, <em>Secondary School Certificate (SSC)</em><br>Percentage: 75.40%</div><small>06/2021 \u2013 03/2022</small></div>
-  <h4>SKILLS</h4><div class="chips">${SKILLS.map(s => `<span class="pill">${s}</span>`).join('')}</div>
-  <h4>LANGUAGES</h4><p>English \u00b7 Marathi \u00b7 Hindi</p>
-  <h4>PROJECTS</h4><div class="it"><div><b>AI Based Intrusion Detection System</b><br>A cybersecurity-focused application that detects and classifies malicious network activity using machine learning, with intelligent, automated threat detection, high accuracy and reduced false positives.</div><small>03/2026 \u2013 04/2026</small></div>
-  <h4>INTERESTS</h4><p>Technology Innovation \u00b7 Research &amp; Development \u00b7 CTF Challenges \u00b7 Fitness \u00b7 Continuous Learning</p>
-  <h4>PUBLICATIONS</h4><div class="it"><div><b>FitConnect: The Fitness Community App</b><br><em>Journal of International Research for Engineering &amp; Management</em></div><small>03/2025</small></div>
+  <div class="it"><div><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><br><em>Bachelor of Engineering (B.E.) in Computer Science and Engineering</em><br>SE SGPA: 8.59, First Class with Distinction</div><small>09/2025 – 06/2028</small></div>
+  <div class="it"><div><b>Marathwada Mitra Mandal's Polytechnic</b><br><em>Diploma in Computer Engineering</em><br>Percentage: 90.00%, First Class with Distinction</div><small>07/2022 – 05/2025</small></div>
+  <div class="it"><div><b>Matru Vidyalaya</b> — <em>Secondary School Certificate (SSC)</em><br>Percentage: 75.40%</div><small>06/2021 – 03/2022</small></div>
+  <h4>SKILLS</h4>
+  <div class="chips">${['Full-Stack Application Development','Cybersecurity','Networking','Cloud Computing','Linux','Artificial Intelligence','UI/UX Designing','Git & GitHub'].map(s => `<span class="pill">${s}</span>`).join('')}</div>
+  <h4>PROJECTS</h4>
+  <div class="it"><div><b>AI Based Intrusion Detection System</b><br>The AI Intrusion Detection System is a cybersecurity-focused application designed to detect and classify malicious network activities using machine learning techniques. This system analyzes real-time or recorded network traffic data and identifies potential cyber threats such as unauthorized access, abnormal traffic behavior, and attack patterns. The goal is to improve network security by providing intelligent and automated threat detection with high accuracy and reduced false positives.</div><small>03/2026 – 04/2026</small></div>
+  <h4>PUBLICATIONS</h4>
+  <div class="it"><div><b>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</b><br><em>International Journal of Scientific Research in Engineering and Management</em></div><small>Dec 2026</small></div>
+  <div class="it"><div><b>FitConnect: The Fitness Community App</b><br><em>Journal of International Research for Engineering &amp; Management</em></div><small>03/2025</small></div>
   <h4>ORGANIZATIONS</h4>
-  <div class="it"><div><b>OWASP NMIET</b>, <em>Cybersecurity Researcher &amp; CTF Analyst</em></div><small>10/2026 \u2013 Present</small></div>
-  <div class="it"><div><b>IEEE NMIET</b>, <em>Researcher</em></div><small>07/2026 \u2013 Present</small></div>
+  <div class="it"><div><b>IMUN</b> — <em>Intern &amp; Campus Ambassador</em></div><small>12/2026 – Present</small></div>
+  <div class="it"><div><b>CaptureTheGlobe</b> — <em>Founder</em></div><small>12/2026 – Present</small></div>
+  <div class="it"><div><b>OWASP NMIET</b> — <em>Lead of Security &amp; CTF Team</em></div><small>10/2026 – Present</small></div>
+  <div class="it"><div><b>IEEE NMIET</b> — <em>Researcher</em></div><small>07/2026 – Present</small></div>
+  <h4>LANGUAGES &amp; INTERESTS</h4>
+  <p>Languages: English · Marathi · Hindi</p>
+  <p>Interests: Technology Innovation · CTF Challenges · Fitness · Continuous Learning</p>
  </article>
  <aside class="rs-right"><iframe src="assets/docs/resume.pdf#page=1&zoom=page-fit&view=Fit" title="Resume PDF"></iframe></aside>
 </div>`;
+
 
 let certFilter = 'All';
 R.certificates = () => {
