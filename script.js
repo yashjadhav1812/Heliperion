@@ -382,9 +382,10 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
   <div class="it"><div><b>OWASP NMIET</b> — <em>Lead of Security &amp; CTF Team</em></div><small>10/2026 – Present</small></div>
   <div class="it"><div><b>IEEE NMIET</b> — <em>Researcher</em></div><small>07/2026 – Present</small></div>
   <div class="it"><div><b>International Model United Nation</b> — <em>Campus Ambassador &amp; Intern</em></div><small>12/2026 – Present</small></div>
-  <h4>LANGUAGES &amp; INTERESTS</h4>
-  <p>Languages: English · Marathi · Hindi</p>
-  <p>Interests: Technology Innovation · CTF Challenges · Fitness · Continuous Learning</p>
+  <h4>INTERESTS</h4>
+  <p>Technology Innovation · CTF Challenges · Fitness · Continuous Learning</p>
+  <h4>LANGUAGES</h4>
+  <p>English · Marathi · Hindi</p>
  </article>
  <aside class="rs-right"><iframe src="assets/docs/resume.pdf#page=1&zoom=page-fit&view=Fit" title="Resume PDF"></iframe></aside>
 </div>`;
