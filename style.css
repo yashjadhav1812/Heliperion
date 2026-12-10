@@ -265,17 +265,6 @@ button.btn.primary{background:linear-gradient(135deg,var(--blue),var(--blue2));c
 .ab .txt p{font-size:17px;line-height:1.8;color:#d4d8f7;margin-bottom:18px;max-width:64ch}
 .ab .txt p:first-child::first-line{color:#fff;font-weight:500}
 .fact{margin-bottom:18px}.fact h4{font:600 20px 'Cormorant Garamond',serif;color:var(--gold);margin-bottom:8px}
-.company-card{display:flex;align-items:center;gap:18px;padding:18px;background:linear-gradient(145deg,#171832,#101022);border:1px solid var(--line);border-radius:18px;transition:border-color .2s,transform .2s}
-.company-card:hover{border-color:var(--blue);transform:translateY(-2px)}
-.company-logo{width:88px;height:88px;object-fit:cover;border-radius:18px;flex:none;background:#100b1c}
-.company-details{min-width:0}
-.company-details h3{font:600 23px 'Cormorant Garamond',serif;color:#fff;margin:0 0 3px}
-.company-role{font-size:14px;color:#cfd4f5;margin:0 0 8px}
-.company-link{font-size:13px;color:#aeb6ee;text-decoration:none;overflow-wrap:anywhere}
-.company-link:hover{color:var(--gold)}
-.company-link span{margin-left:3px}
-@media(max-width:520px){.company-card{align-items:flex-start;gap:13px;padding:14px}.company-logo{width:68px;height:68px;border-radius:14px}.company-details h3{font-size:20px}}
-
 .fact p{font-size:14px;color:#cfd4f5;margin-bottom:6px}
 .cl{display:flex;align-items:center;gap:16px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;transition:.25s}
 .cl:hover{border-color:var(--blue);transform:translateY(-3px)}
