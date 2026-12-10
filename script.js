@@ -360,9 +360,9 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
  <article class="paper">
   <h2>Yash Jadhav</h2><div class="t">Computer Science Engineering Student | Software Developer</div>
   <div class="ct"><span>${ic('mail')} jadhavyash.tech@gmail.com</span><span>${ic('phone')} 8999806443</span><span>${ic('pin')} Pune, Maharashtra, India</span></div>
-  <div class="ct"><span>${brand('li')} linkedin.com/in/yashjadhav1812</span><span>${GHI} github.com/yashjadhav1812</span><span>${ic('web')} heliperion-1812.vercel.app</span></div>
+  <div class="ct"><span>${brand('li').replace('<svg','<svg class="ic" style="fill:currentColor;stroke:none"')} linkedin.com/in/yashjadhav1812</span><span>${GHI} github.com/yashjadhav1812</span><span>${ic('web')} heliperion-1812.vercel.app</span></div>
   <h4>SUMMARY</h4>
-  <p>Computer Science Engineering student with expertise in full-stack web and mobile application development, computer networking, cybersecurity, and UI/UX design. Actively involved in research and technical initiatives through IEEE and OWASP NMIET, with a strong focus on innovation, emerging technologies, and developing user-centric solutions to real-world challenges.</p>
+  <p>Computer Science Engineering student and software developer with a strong foundation in full-stack web and mobile application development, cybersecurity, computer networking, cloud computing, artificial intelligence, and UI/UX design. Builds practical, user-focused digital solutions and explores emerging technologies through hands-on projects and research. Actively contributes to the technology community as Founder of CaptureTheGlobe, Lead of the Security & CTF Team at OWASP NMIET, and Researcher at IEEE NMIET. Published researcher with a keen interest in cybersecurity innovation, research and development, CTF challenges, and solving real-world problems through technology.</p>
   <h4>EDUCATION</h4>
   <div class="it"><div><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><br><em>Bachelor of Engineering (B.E.) in Computer Science and Engineering</em><br>First Class with Distinction</div><small>09/2025 – 06/2028</small></div>
   <div class="it"><div><b>Marathwada Mitra Mandal's Polytechnic</b><br><em>Diploma in Computer Engineering</em><br>First Class with Distinction</div><small>08/2022 – 05/2025</small></div>
