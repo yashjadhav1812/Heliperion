@@ -364,15 +364,18 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
   <h4>SUMMARY</h4>
   <p>Computer Science Engineering student with expertise in full-stack web and mobile application development, computer networking, cybersecurity, and UI/UX design. Actively involved in research and technical initiatives through IEEE and OWASP NMIET, with a strong focus on innovation, emerging technologies, and developing user-centric solutions to real-world challenges.</p>
   <h4>EDUCATION</h4>
-  <div class="it"><div><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><br><em>Bachelor of Engineering (B.E.) in Computer Science and Engineering</em><br>SE SGPA: 8.59, First Class with Distinction</div><small>09/2025 – 06/2028</small></div>
-  <div class="it"><div><b>Marathwada Mitra Mandal's Polytechnic</b><br><em>Diploma in Computer Engineering</em><br>Percentage: 90.00%, First Class with Distinction</div><small>07/2022 – 05/2025</small></div>
-  <div class="it"><div><b>Matru Vidyalaya</b> — <em>Secondary School Certificate (SSC)</em><br>Percentage: 75.40%</div><small>06/2021 – 03/2022</small></div>
+  <div class="it"><div><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><br><em>Bachelor of Engineering (B.E.) in Computer Science and Engineering</em><br>First Class with Distinction</div><small>09/2025 – 06/2028</small></div>
+  <div class="it"><div><b>Marathwada Mitra Mandal's Polytechnic</b><br><em>Diploma in Computer Engineering</em><br>First Class with Distinction</div><small>07/2022 – 05/2025</small></div>
+  <div class="it"><div><b>Matru Vidyalaya</b> — <em>Secondary School Certificate (SSC)</em><br>First Class with Distinction</div><small>06/2021 – 03/2022</small></div>
   <h4>SKILLS</h4>
   <div class="chips">${['Full-Stack Application Development','Cybersecurity','Networking','Cloud Computing','Linux','Artificial Intelligence','UI/UX Designing','Git & GitHub'].map(s => `<span class="pill">${s}</span>`).join('')}</div>
   <h4>PROJECTS</h4>
-  <div class="it"><div><b>AI Based Intrusion Detection System</b><br>The AI Intrusion Detection System is a cybersecurity-focused application designed to detect and classify malicious network activities using machine learning techniques. This system analyzes real-time or recorded network traffic data and identifies potential cyber threats such as unauthorized access, abnormal traffic behavior, and attack patterns. The goal is to improve network security by providing intelligent and automated threat detection with high accuracy and reduced false positives.</div><small>03/2026 – 04/2026</small></div>
+  <div class="it"><div><b>A3IDS — Adaptive AI Autonomous Intrusion Detection System</b></div></div>
+  <div class="it"><div><b>SecurePayX — AI Powered Digital Payment Fraud Detection &amp; Prevention</b></div></div>
+  <div class="it"><div><b>ElevateX — AI Skill Gap &amp; Career Roadmap Platform</b></div></div>
+  <div class="it"><div><b>CipherGuard AI</b></div></div>
   <h4>PUBLICATIONS</h4>
-  <div class="it"><div><b>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</b><br><em>International Journal of Scientific Research in Engineering and Management</em></div><small>Dec 2026</small></div>
+  <div class="it"><div><b>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</b><br><em>International Journal of Multidisciplinary Research in Science, Engineering and Technology</em></div><small>Dec 2026</small></div>
   <div class="it"><div><b>FitConnect: The Fitness Community App</b><br><em>Journal of International Research for Engineering &amp; Management</em></div><small>03/2025</small></div>
   <h4>ORGANIZATIONS</h4>
   <div class="it"><div><b>IMUN</b> — <em>Intern &amp; Campus Ambassador</em></div><small>12/2026 – Present</small></div>
