@@ -465,16 +465,20 @@ R['security-ctf'] = () => head('Security & CTF','Write-ups, labs and challenges.
   </div>
 </div>`;
 
-R.about = () => head('About','Student, builder and researcher.') + `
+R.about = () => head('About','Computer Science Engineering Student | Software Developer') + `
 <div class="ab">
  <div class="txt">
-  <p>I'm Yash Jadhav, a Computer Science and Engineering student at NMIET, Pune. I like building things that are both useful and secure: full-stack web and mobile apps, networked systems, and machine learning models that protect them.</p>
-  <p>My work sits between cybersecurity, AI/ML and research. I have co-authored papers on intrusion detection for connected vehicles, 6G networks, wireless sensor networks, federated IoT security, medical imaging, water-quality remote sensing, prompt-injection defence, Web3 e-waste tracking, mmWave radar, smart-grid power quality, adaptive building sensing and a fitness community app, and I have built projects like A3IDS, AgentShield AI, SMSentinel and this Heliperion site. I am a researcher at IEEE NMIET, a cybersecurity researcher and CTF analyst at OWASP NMIET, and I took part in Smart India Hackathon 2026 with Team PolarisX.</p>
-  <p>Right now I am learning cloud computing, Linux, UI/UX and SOC analyst skills. Outside code, I follow tech innovation, take on CTF challenges, keep fit and try to learn something new every day. Heliperion is where I keep all of it, so nothing I learn gets lost.</p>
+  <p>I'm Yash Jadhav, a Computer Science Engineering student and software developer based in Pune, Maharashtra. My work and learning focus on full-stack web and mobile application development, computer networking, cybersecurity, and UI/UX design.</p>
+  <p>I'm interested in building useful, user-focused digital solutions and exploring emerging technologies. I develop projects across cybersecurity, artificial intelligence, digital payment fraud prevention, and career development, including A3IDS (Adaptive AI Autonomous Intrusion Detection System), SecurePayX, ElevateX, and CipherGuard AI.</p>
+  <p>Alongside development, I actively participate in research and technical communities. I am the Founder of CaptureTheGlobe, Lead of the Security &amp; CTF Team at OWASP NMIET, and a Researcher at IEEE NMIET. I also serve as a Campus Ambassador &amp; Intern with International Model United Nation.</p>
+  <p>My publications include research on privacy-aware adaptive federated edge intelligence for real-time intrusion detection in heterogeneous IoT networks, and FitConnect: The Fitness Community App. I enjoy technology innovation, research and development, CTF challenges, fitness, and continuous learning.</p>
  </div>
  <aside>
-  <div class="fact"><h4>Education</h4><p><b>NMIET</b>, B.E. Computer Science and Engineering</p><p>Marathwada Mitra Mandal's Polytechnic, Diploma in Computer Engineering (90.00%)</p></div>
-  <div class="fact"><h4>Organizations</h4><p>OWASP NMIET, Cybersecurity Researcher &amp; CTF Analyst</p><p>IEEE NMIET, Researcher</p></div>
+  <div class="fact"><h4>Education</h4><p><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><br>B.E. in Computer Science and Engineering</p><p><b>Marathwada Mitra Mandal's Polytechnic</b><br>Diploma in Computer Engineering</p><p><b>Matru Vidyalaya</b><br>Secondary School Certificate (SSC)</p></div>
+  <div class="fact"><h4>Skills</h4><div class="chips">${['Full-Stack Application Development','Cybersecurity','Networking','Cloud Computing','Artificial Intelligence','Linux','UI/UX Designing','Git & GitHub'].map(i => `<span class="pill">${i}</span>`).join('')}</div></div>
+  <div class="fact"><h4>Projects</h4><p>A3IDS — Adaptive AI Autonomous Intrusion Detection System</p><p>SecurePayX — AI Powered Digital Payment Fraud Detection &amp; Prevention</p><p>ElevateX — AI Skill Gap &amp; Career Roadmap Platform</p><p>CipherGuard AI</p></div>
+  <div class="fact"><h4>Organizations</h4><p>CaptureTheGlobe — Founder</p><p>OWASP NMIET — Lead of Security &amp; CTF Team</p><p>IEEE NMIET — Researcher</p><p>International Model United Nation — Campus Ambassador &amp; Intern</p></div>
+  <div class="fact"><h4>Publications</h4><p>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</p><p>FitConnect: The Fitness Community App</p></div>
   <div class="fact"><h4>Interests</h4><div class="chips">${['Technology Innovation','Research & Development','CTF Challenges','Fitness','Continuous Learning'].map(i => `<span class="pill">${i}</span>`).join('')}</div></div>
   <div class="fact"><h4>Languages</h4><p>English, Marathi, Hindi</p></div>
  </aside>
