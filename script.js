@@ -375,8 +375,8 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
   <div class="it"><div><b>ElevateX — AI Skill Gap &amp; Career Roadmap Platform</b></div></div>
   <div class="it"><div><b>CipherGuard AI</b></div></div>
   <h4>PUBLICATIONS</h4>
-  <div class="it"><div><b>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</b><br><em>International Journal of Multidisciplinary Research in Science, Engineering and Technology</em></div><small>Dec 2026</small></div>
-  <div class="it"><div><b>FitConnect: The Fitness Community App</b><br><em>Journal of International Research for Engineering &amp; Management</em></div><small>03/2025</small></div>
+  <div class="it"><div><b>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</b><br><em>International Journal of Multidisciplinary Research in Science, Engineering and Technology</em></div></div>
+  <div class="it"><div><b>FitConnect: The Fitness Community App</b><br><em>Journal of International Research for Engineering &amp; Management</em></div></div>
   <h4>ORGANIZATIONS</h4>
   <div class="it"><div><b>IMUN</b> — <em>Intern &amp; Campus Ambassador</em></div><small>12/2026 – Present</small></div>
   <div class="it"><div><b>CaptureTheGlobe</b> — <em>Founder</em></div><small>12/2026 – Present</small></div>
