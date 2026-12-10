@@ -364,9 +364,9 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
   <h4>SUMMARY</h4>
   <p style="text-align: justify;">Computer Science Engineering student and software developer with a strong foundation in full-stack web and mobile application development, cybersecurity, computer networking, cloud computing, artificial intelligence, and UI/UX design. Builds practical, user-focused digital solutions and explores emerging technologies through hands-on projects and research. Actively contributes to the technology community as Founder of CaptureTheGlobe, Lead of the Security & CTF Team at OWASP NMIET, and Researcher at IEEE NMIET. Published researcher with a keen interest in cybersecurity innovation, research and development, CTF challenges, and solving real-world problems through technology.</p>
   <h4>EDUCATION</h4>
-  <div class="it"><div><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><br><em>Bachelor of Engineering (B.E.) in Computer Science and Engineering</em><br>First Class with Distinction</div><small>09/2025 – 06/2028</small></div>
-  <div class="it"><div><b>Marathwada Mitra Mandal's Polytechnic</b><br><em>Diploma in Computer Engineering</em><br>First Class with Distinction</div><small>08/2022 – 05/2025</small></div>
-  <div class="it"><div><b>Matru Vidyalaya</b><br><em>Secondary School Certificate (SSC)</em><br>First Class with Distinction</div><small>06/2021 – 03/2022</small></div>
+  <div class="it edu-item"><div class="edu-info"><div class="edu-head"><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><small>09/2025 – 06/2028</small></div><em>Bachelor of Engineering (B.E.) in Computer Science and Engineering</em><div>First Class with Distinction</div></div></div>
+  <div class="it edu-item"><div class="edu-info"><div class="edu-head"><b>Marathwada Mitra Mandal's Polytechnic</b><small>08/2022 – 05/2025</small></div><em>Diploma in Computer Engineering</em><div>First Class with Distinction</div></div></div>
+  <div class="it edu-item"><div class="edu-info"><div class="edu-head"><b>Matru Vidyalaya</b><small>06/2021 – 03/2022</small></div><em>Secondary School Certificate (SSC)</em><div>First Class with Distinction</div></div></div>
   <h4>SKILLS</h4>
   <div class="chips">${['Full-Stack Application Development','Cybersecurity','Networking','Cloud Computing','Linux','Artificial Intelligence','UI/UX Designing','Git & GitHub'].map(s => `<span class="pill">${s}</span>`).join('')}</div>
   <h4>PROJECTS</h4>
