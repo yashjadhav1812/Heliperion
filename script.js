@@ -365,7 +365,7 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
   <p>Computer Science Engineering student with expertise in full-stack web and mobile application development, computer networking, cybersecurity, and UI/UX design. Actively involved in research and technical initiatives through IEEE and OWASP NMIET, with a strong focus on innovation, emerging technologies, and developing user-centric solutions to real-world challenges.</p>
   <h4>EDUCATION</h4>
   <div class="it"><div><b>Nutan Maharashtra Institute of Engineering and Technology (NMIET)</b><br><em>Bachelor of Engineering (B.E.) in Computer Science and Engineering</em><br>First Class with Distinction</div><small>09/2025 – 06/2028</small></div>
-  <div class="it"><div><b>Marathwada Mitra Mandal's Polytechnic</b><br><em>Diploma in Computer Engineering</em><br>First Class with Distinction</div><small>07/2022 – 05/2025</small></div>
+  <div class="it"><div><b>Marathwada Mitra Mandal's Polytechnic</b><br><em>Diploma in Computer Engineering</em><br>First Class with Distinction</div><small>08/2022 – 05/2025</small></div>
   <div class="it"><div><b>Matru Vidyalaya</b> — <em>Secondary School Certificate (SSC)</em><br>First Class with Distinction</div><small>06/2021 – 03/2022</small></div>
   <h4>SKILLS</h4>
   <div class="chips">${['Full-Stack Application Development','Cybersecurity','Networking','Cloud Computing','Linux','Artificial Intelligence','UI/UX Designing','Git & GitHub'].map(s => `<span class="pill">${s}</span>`).join('')}</div>
