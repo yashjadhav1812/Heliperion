@@ -378,10 +378,10 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
   <div class="it"><div><b>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</b><br><em>International Journal of Multidisciplinary Research in Science, Engineering and Technology</em></div></div>
   <div class="it"><div><b>FitConnect: The Fitness Community App</b><br><em>Journal of International Research for Engineering &amp; Management</em></div></div>
   <h4>ORGANIZATIONS</h4>
-  <div class="it"><div><b>IMUN</b> — <em>Intern &amp; Campus Ambassador</em></div><small>12/2026 – Present</small></div>
   <div class="it"><div><b>CaptureTheGlobe</b> — <em>Founder</em></div><small>12/2026 – Present</small></div>
   <div class="it"><div><b>OWASP NMIET</b> — <em>Lead of Security &amp; CTF Team</em></div><small>10/2026 – Present</small></div>
   <div class="it"><div><b>IEEE NMIET</b> — <em>Researcher</em></div><small>07/2026 – Present</small></div>
+  <div class="it"><div><b>International Model United Nation</b> — <em>Campus Ambassador &amp; Intern</em></div><small>12/2026 – Present</small></div>
   <h4>LANGUAGES &amp; INTERESTS</h4>
   <p>Languages: English · Marathi · Hindi</p>
   <p>Interests: Technology Innovation · CTF Challenges · Fitness · Continuous Learning</p>
