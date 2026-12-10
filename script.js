@@ -378,10 +378,10 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
   <div class="it"><div><b>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</b><br><em>International Journal of Multidisciplinary Research in Science, Engineering and Technology</em></div></div>
   <div class="it"><div><b>FitConnect: The Fitness Community App</b><br><em>Journal of International Research for Engineering &amp; Management</em></div></div>
   <h4>ORGANIZATIONS</h4>
-  <div class="it"><div><b>CaptureTheGlobe</b> — <em>Founder</em></div><small>12/2026 – Present</small></div>
-  <div class="it"><div><b>OWASP NMIET</b> — <em>Lead of Security &amp; CTF Team</em></div><small>10/2026 – Present</small></div>
-  <div class="it"><div><b>IEEE NMIET</b> — <em>Researcher</em></div><small>07/2026 – Present</small></div>
-  <div class="it"><div><b>International Model United Nation</b> — <em>Campus Ambassador &amp; Intern</em></div><small>12/2026 – Present</small></div>
+  <div class="it"><div class="edu-info"><div class="edu-head"><b>CaptureTheGlobe</b><small>12/2026 – Present</small></div><em>Founder</em></div></div>
+  <div class="it"><div class="edu-info"><div class="edu-head"><b>OWASP NMIET</b><small>10/2026 – Present</small></div><em>Lead of Security &amp; CTF Team</em></div></div>
+  <div class="it"><div class="edu-info"><div class="edu-head"><b>IEEE NMIET</b><small>07/2026 – Present</small></div><em>Researcher</em></div></div>
+  <div class="it"><div class="edu-info"><div class="edu-head"><b>International Model United Nation</b><small>12/2026 – Present</small></div><em>Campus Ambassador &amp; Intern</em></div></div>
   <h4>INTERESTS</h4>
   <p>Technology Innovation · CTF Challenges · Fitness · Continuous Learning</p>
   <h4>LANGUAGES</h4>
