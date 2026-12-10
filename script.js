@@ -377,11 +377,15 @@ R.resume = () => head('Resume','Read it here, view it full screen, or download t
   <h4>PUBLICATIONS</h4>
   <div class="it"><div><b>Privacy-Aware Adaptive Federated Edge Intelligence for Real-Time Intrusion Detection in Heterogeneous IoT Networks</b><br><em>International Journal of Multidisciplinary Research in Science, Engineering and Technology</em></div></div>
   <div class="it"><div><b>FitConnect: The Fitness Community App</b><br><em>Journal of International Research for Engineering &amp; Management</em></div></div>
-  <h4>ORGANIZATIONS</h4>
-  <div class="it"><div class="edu-info"><div class="edu-head"><b>CaptureTheGlobe</b><small>12/2026 – Present</small></div><em>Founder</em></div></div>
-  <div class="it"><div class="edu-info"><div class="edu-head"><b>OWASP NMIET</b><small>10/2026 – Present</small></div><em>Lead of Security &amp; CTF Team</em></div></div>
-  <div class="it"><div class="edu-info"><div class="edu-head"><b>IEEE NMIET</b><small>07/2026 – Present</small></div><em>Researcher</em></div></div>
-  <div class="it"><div class="edu-info"><div class="edu-head"><b>International Model United Nation</b><small>12/2026 – Present</small></div><em>Campus Ambassador &amp; Intern</em></div></div>
+  <h4>COMPANY</h4>
+  <div class="company-card">
+   <img class="company-logo" src="assets/capturetheglobe.webp" alt="CaptureTheGlobe logo">
+   <div class="company-details">
+    <h3>CaptureTheGlobe</h3>
+    <p class="company-role">Founder</p>
+    <a class="company-link" href="https://capturetheglobe.vercel.app" target="_blank" rel="noopener noreferrer">capturetheglobe.vercel.app <span aria-hidden="true">↗</span></a>
+   </div>
+  </div>
   <h4>INTERESTS</h4>
   <p>Technology Innovation · CTF Challenges · Fitness · Continuous Learning</p>
   <h4>LANGUAGES</h4>
