@@ -25,6 +25,7 @@ const DLS = {
  resume:['assets/docs/resume.pdf','Yash_Jadhav_Resume.pdf'],
  sih:['assets/docs/sih-certificate.pdf','Smart_India_Hackathon_2026_Certificate.pdf'],
  offer:['assets/docs/imun-offer-letter.pdf','IMUN_Internship_Offer_Letter.pdf'],
+ internpe:['assets/docs/internpe-offer-letter.webp','InternPE_Cyber_Security_Internship_Offer_Letter.webp','image/webp'],
  'unified-mentor':['assets/docs/unified-mentor.pdf','unified-mentor.pdf'],
  'dynamite-webtech':['assets/docs/dynamite-webtech.pdf','dynamite-webtech.pdf'],
  'ieee-offer':['assets/docs/ieee-offer-letter.pdf','IEEE_NMIET_Offer_Letter.pdf'],
@@ -414,6 +415,13 @@ R.notes = () => head('Notes','Study notes you can search, read and download.') +
 
 R.achievements = () => head('Achievements','Offers, awards and milestones.') +
   `<div class="grid cols3">
+   <article class="doc">
+    <div class="th" style="background:linear-gradient(135deg,#101a35,#263d78);display:grid;place-items:center;color:#fff;text-align:center;padding:22px" aria-label="InternPE offer letter preview"><div><div style="font-size:13px;letter-spacing:2px;color:#a9c5ff">INTERNPE</div><div style="font-size:30px;font-weight:800;margin:10px 0">OFFER LETTER</div><div style="font-size:13px">IP#89994 · CYBER SECURITY</div></div></div>
+    <div class="bd"><span class="pill g">Offer letter</span><h3>Cyber Security Intern – InternPE</h3>
+    <p>Selected for the InternPE Cyber Security Internship Program, an 8-week program running from 4 January 2027 to 28 February 2027. Offer reference: IP#89994.</p>
+    <div class="row"><span class="pill">Cyber Security</span><span class="pill">8 Weeks</span></div>
+    <div class="row"><span class="pill">04 Jan – 28 Feb 2027</span></div></div>
+   </article>
    <article class="doc">
     <div class="th pdf-card-preview" style="overflow:hidden;background:#111827" ${open('Unified Mentor Cybersecurity Internship Offer Letter','assets/docs/unified-mentor.pdf')}><iframe src="assets/docs/unified-mentor.pdf#page=1&toolbar=0&navpanes=0&scrollbar=0&view=FitH" title="Unified Mentor offer letter preview" loading="lazy" tabindex="-1" style="width:100%;height:100%;border:0;pointer-events:none;background:#fff"></iframe></div>
     <div class="bd"><span class="pill g">Offer letter</span><h3>Cybersecurity Intern – Unified Mentor</h3>
