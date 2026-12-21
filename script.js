@@ -25,7 +25,6 @@ const DLS = {
  resume:['assets/docs/resume.pdf','Yash_Jadhav_Resume.pdf'],
  sih:['assets/docs/sih-certificate.pdf','Smart_India_Hackathon_2026_Certificate.pdf'],
  offer:['assets/docs/imun-offer-letter.pdf','IMUN_Internship_Offer_Letter.pdf'],
- internpe:['assets/docs/internpe-offer-letter.webp','InternPE_Cyber_Security_Internship_Offer_Letter.webp','image/webp'],
  'unified-mentor':['assets/docs/unified-mentor.pdf','unified-mentor.pdf'],
  'dynamite-webtech':['assets/docs/dynamite-webtech.pdf','dynamite-webtech.pdf'],
  'ieee-offer':['assets/docs/ieee-offer-letter.pdf','IEEE_NMIET_Offer_Letter.pdf'],
